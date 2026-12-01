@@ -1,3 +1,32 @@
+Picture note: this repository ships no screenshot or banner of its own. Its only image asset is an error-screen capture inside the wxn8n subproject (wxn8n/assets/ERROR.png), which is not a header picture, so no picture is added here rather than an invented one.
+
+## Ovia Inc — AICode fork
+
+This repository is a fork of [sylearn/AICode](https://github.com/sylearn/AICode), held in the Ovia Inc collection for evaluation. Modifications by Ovia Inc: this header (Ovia section, story, and reference note), added December 2026 as part of the aicode fork pass. Upstream code and content are otherwise unchanged from the fork point, except where a later commit says so. All credit for the project belongs to the upstream authors and contributors; the licence is MIT, as recorded in the upstream repository. The upstream README also has a Chinese edition (README_CN.md), linked from the top of the README itself.
+
+### What this is
+
+AICode is a collection of practical AI utility scripts for Windows, macOS and Linux, in Bash and PowerShell, designed to simplify AI development workflows and automate common tasks. It has three main parts, as documented in its own README. First, WXn8n, a bot that connects WeChat with the n8n workflow platform: AI-powered replies for text messages, automatic handling of images and documents, group permission control and user management, a built-in command system, real-time monitoring of chosen users and groups, and webhook authentication. Second, an automated deployment tool for a terminal coding agent, with installers across the three desktop systems. Third, a Copilot API proxy service, which exposes a Copilot-style API endpoint that other tools can consume. Each part carries its own setup steps and configuration templates in the repository.
+
+### Story
+
+Collections like this one are the parts bin of the agent era: small, working scripts, each solving one integration problem that somebody actually hit. A chat application bridged into a workflow engine, an installer that removes setup friction, a proxy that lets one tool speak through another tool's API. None of those pieces is a product on its own, and that is exactly the point of holding the fork. OVIA's toolkit and harness work keeps needing the same three patterns, and this collection holds compact reference implementations of all three, under MIT, with credit intact. We forked sylearn/AICode in December 2026 as a parts reference: pieces are evaluated here and absorbed into toolkit work where they fit. No standalone offer is built on this repository, and none is implied by its presence on the shelf.
+
+### What we evaluate
+
+- The WXn8n bridge as a chat-to-workflow pattern: message handling, the permission model and webhook authentication.
+- The deployment scripts: cross-platform install and update handling, and what they assume about the machine.
+- The Copilot API proxy: how the endpoint is exposed and what a consuming tool must match.
+- Per-part licence hygiene, so any absorbed piece carries its MIT terms and credit with it.
+
+### Version française — section Ovia
+
+Ce dépôt est un fork de [sylearn/AICode](https://github.com/sylearn/AICode), conservé dans la collection Ovia Inc à des fins d'évaluation. Modifications par Ovia Inc : cet en-tête, ajouté en décembre 2026 dans le cadre du passage de forks aicode. Le code et le contenu en amont sont par ailleurs inchangés par rapport au point de fork. Tout le crédit du projet revient aux auteurs et contributeurs en amont; la licence est MIT, telle qu'enregistrée dans le dépôt en amont. Nous évaluons cette collection de scripts utilitaires IA (un robot WeChat relié aux flux n8n, un outil de déploiement automatisé pour agent de codage et un proxy d'API Copilot) comme réserve de pièces de référence pour nos travaux d'outillage, sans offre autonome construite sur ce dépôt.
+
+### Versión en español — sección Ovia
+
+Este repositorio es un fork de [sylearn/AICode](https://github.com/sylearn/AICode), conservado en la colección de Ovia Inc con fines de evaluación. Modificaciones de Ovia Inc: este encabezado, añadido en diciembre de 2026 como parte del pase de forks aicode. El código y el contenido originales permanecen por lo demás sin cambios desde el punto de fork. Todo el crédito del proyecto corresponde a los autores y colaboradores originales; la licencia es MIT, según consta en el repositorio original. Evaluamos esta colección de scripts utilitarios de IA (un bot de WeChat conectado a los flujos de n8n, una herramienta de despliegue automatizado para agentes de codificación y un proxy de API de Copilot) como reserva de piezas de referencia para nuestro trabajo de herramientas, sin una oferta independiente construida sobre este repositorio.
+
 # 🤖 AI Utility Scripts Collection
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue.svg)](https://github.com)
